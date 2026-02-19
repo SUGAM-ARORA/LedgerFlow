@@ -1,0 +1,8 @@
+github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8PMEWLlHrwlh511i+nLqWse2KLmQaA=
+github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpNw/VLOqaIwfCoNAucI=
+github.com/gorilla/mux v1.8.1 h1:TuBL49tXNrBegPEx13UlwQbQNjL4IcOGnjsDNstjz8=
+github.com/gorilla/mux v1.8.1/go.mod h1:DVbg23sWSpFRCP0SfiEN6jmVM3kmDlK915oH52EYGo=
+github.com/joho/godotenv v1.5.1 h1:7P7uKO7qvEjnQzL5+i40aJVheQuDZo1RFi2eNvPpFI=
+github.com/joho/godotenv v1.5.1/go.mod h1:f4LDr5Voq0i2e/R5DDNOoa2zzDfwtkZa49PnSMkqq8=
+github.com/lib/pq v1.10.9 h1:YXG7RB+JIjhP29X+OtkiDnYaXQsRKST5V9zDaxQDSQ=
+github.com/lib/pq v1.10.9/go.mod h1:AlVN5x4e4Gibson5SEcceauKTfpl3In4UfeimD9twQ1w=
